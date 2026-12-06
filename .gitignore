@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.venv*/
+venv/
+
+# Test / tool caches
+.cache/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# MLflow
+mlflow.db
+mlartifacts/
+mlruns/
+
+# Data and generated artifacts
+data/raw/
+data/processed/
+artifacts/
+
+# Secrets
+.env
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,7 +1,6 @@
 # Python
 __pycache__/
 *.py[cod]
-.venv/
 .venv*/
 venv/
 
@@ -17,12 +16,13 @@ mlartifacts/
 mlruns/
 
 # Data and generated artifacts
-data/raw/
-data/processed/
+data/
 artifacts/
 
 # Secrets
 .env
+credentials.json
+token.json
 
 # IDE / OS
 .vscode/

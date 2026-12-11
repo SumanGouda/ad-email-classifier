@@ -44,3 +44,9 @@ training_params = {
 mlflow_tracking_uri = f"sqlite:///{(PROJECT_ROOT / 'mlflow.db').as_posix()}"   # run history (.db is created automatically)
 mlflow_artifact_uri = (PROJECT_ROOT / "mlartifacts").as_uri()                  # where logged files are stored
 mlflow_experiment_name = "ad_email_classifier"
+
+# ---- classes (label id -> readable name) ----
+class_names = {0: "forum", 1: "promotions", 2: "social_media", 3: "spam", 4: "updates", 5: "verify_code"}
+
+# ---- serving (how the backend loads the model) ----
+serving_backend = "file"   # "file" = local .keras + vocab.json (later: "mlflow")

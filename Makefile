@@ -20,7 +20,7 @@ ui:
 
 # usage: make delete-run RUN_ID=<run_id>
 delete-run:
-	mlflow gc --backend-store-uri $(DB) --run-ids $(RUN_ID)
+	mlflow gc --tracking-uri $(DB) --run-ids $(RUN_ID)
 
 clean-cache:
 	$(PYTHON) -c "import shutil; shutil.rmtree('.cache', ignore_errors=True)"

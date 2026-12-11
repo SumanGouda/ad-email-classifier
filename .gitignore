@@ -9,6 +9,7 @@ venv/
 .cache/
 .pytest_cache/
 .ipynb_checkpoints/
+scratch_predict.py
 
 # MLflow
 mlflow.db
